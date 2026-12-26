@@ -162,6 +162,7 @@ command! PackStatus call PackInit() | call minpac#status()
 "opts {{{
 
 let loaded_netrwPlugin = 1
+let g:molder_natural_sort = 1
 
 let g:lsp_settings_filetype_typescript = [
       \ 'typescript-language-server',
